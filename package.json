@@ -1,0 +1,50 @@
+{
+  "name": "raoul-duke-lounge-lizards",
+  "productName": "Raoul Duke in the Land of the Lounge Lizards",
+  "version": "1.0.0",
+  "description": "A small VGA-style bar adventure that opens in its own window.",
+  "main": "desktop/main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "pack:linux": "electron-builder --linux AppImage",
+    "pack:win": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "33.4.11",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.leftys.raoulduke",
+    "productName": "Raoul Duke in the Land of the Lounge Lizards",
+    "executableName": "raoul-duke-lounge-lizards",
+    "asar": true,
+    "electronLanguages": ["en-US"],
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "index.html",
+      "css/**/*",
+      "js/**/*",
+      "assets/**/*",
+      "desktop/**/*",
+      "package.json"
+    ],
+    "linux": {
+      "target": ["AppImage"],
+      "category": "Game",
+      "artifactName": "raoul-duke-lounge-lizards-linux.${ext}"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        }
+      ],
+      "artifactName": "raoul-duke-lounge-lizards-win.${ext}",
+      "signAndEditExecutable": false
+    }
+  }
+}

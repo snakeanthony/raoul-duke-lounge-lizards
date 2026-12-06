@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <title>Raoul Duke in the Land of the Lounge Lizards</title>
+  <link rel="stylesheet" href="css/style.css?v=26">
+</head>
+<body>
+  <div id="app">
+    <div id="status">
+      <span id="score">Score: 0 of 222</span>
+      <span id="soundbox">
+        <span id="music-readout" hidden>MUSIC 80%</span>
+        <button type="button" id="mute">SOUND: ON</button>
+      </span>
+    </div>
+    <div id="stage">
+      <canvas id="screen" width="640" height="400"></canvas>
+      <div id="bubble" hidden><div id="bubble-text"></div><div class="tail"></div></div>
+      <div id="msg" hidden></div>
+    </div>
+    <form id="parser" autocomplete="off">
+      <label for="cmd">&gt;</label>
+      <input id="cmd" type="text" maxlength="96" spellcheck="false" autocapitalize="off" placeholder="press enter">
+    </form>
+    <p id="hint">Press Enter or click the picture. Arrows move. + and - change the music when the command line is empty. Type LOOK, TALK TO MAN, ORDER WHISKEY. HELP lists the rest.</p>
+  </div>
+  <script src="js/palette.js?v=26"></script>
+  <script src="js/pix.js?v=26"></script>
+  <script src="js/font.js?v=26"></script>
+  <script src="js/audio.js?v=26"></script>
+  <script src="js/sprites.js?v=26"></script>
+  <script src="js/sprites-npc.js?v=26"></script>
+  <script src="js/actors.js?v=26"></script>
+  <script src="js/dialogue.js?v=26"></script>
+  <script src="js/room-street.js?v=26"></script>
+  <script src="js/room-bar.js?v=26"></script>
+  <script src="js/room-hall.js?v=26"></script>
+  <script src="js/room-bath.js?v=26"></script>
+  <script src="js/room-back.js?v=26"></script>
+  <script src="js/parser.js?v=26"></script>
+  <script src="js/verbs.js?v=26"></script>
+  <script src="js/hd.js?v=26"></script>
+  <script src="js/raoul2.js?v=26"></script>
+  <script src="js/hd-npc.js?v=26"></script>
+  <script src="js/engine.js?v=26"></script>
+  <script src="js/main.js?v=26"></script>
+</body>
+</html>

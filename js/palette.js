@@ -1,0 +1,108 @@
+/* VGA-style palette matched to Lefty's: night blue, periwinkle, green tile, dark wood.
+   Not the 16-color EGA set. Indices are ours; nothing here is ripped from Sierra. */
+(function () {
+  var RD = window.RD = window.RD || {};
+  var rgb = [];
+  function add(r, g, b) {
+    rgb.push([r, g, b]);
+    return rgb.length - 1;
+  }
+  var P = {};
+  P.BLK = add(12, 12, 18);
+  P.NIGHT = add(18, 28, 72);
+  P.NIGHT2 = add(32, 48, 110);
+  P.BLDG = add(126, 146, 206);
+  P.BLDG2 = add(86, 106, 176);
+  P.AWN = add(214, 122, 42);
+  P.AWN2 = add(168, 78, 28);
+  P.DOOR = add(156, 36, 40);
+  P.DOOR2 = add(110, 22, 28);
+  P.NEON = add(255, 92, 176);
+  P.NEONG = add(70, 220, 130);
+  P.BRICK = add(132, 68, 58);
+  P.BRICK2 = add(96, 48, 44);
+  P.WALK = add(150, 150, 158);
+  P.WALK2 = add(118, 118, 128);
+  P.STREET = add(42, 42, 50);
+  P.STREET2 = add(28, 28, 34);
+  P.WALL = add(58, 128, 206);
+  P.WALL2 = add(36, 92, 176);
+  P.FLOOR = add(126, 178, 96);
+  P.FLOOR2 = add(72, 128, 62);
+  P.WOOD = add(92, 42, 32);
+  P.WOOD2 = add(58, 24, 20);
+  P.WOODH = add(156, 96, 58);
+  P.SKIN = add(244, 196, 158);
+  P.SKIN2 = add(196, 136, 108);
+  P.HAIR = add(36, 22, 18);
+  P.SHIRT = add(186, 36, 48);
+  P.SHIRT2 = add(128, 20, 36);
+  P.FLOWER = add(250, 214, 64);
+  P.LEAF = add(48, 168, 120);
+  P.VISOR = add(86, 214, 140);
+  P.VISOR2 = add(36, 140, 90);
+  P.GOLD = add(224, 184, 72);
+  P.PINK = add(226, 92, 164);
+  P.WHITE = add(248, 246, 240);
+  P.BLUE = add(48, 72, 168);
+  P.BLUE2 = add(28, 44, 120);
+  P.VEST = add(36, 78, 176);
+  P.MOOSE = add(138, 92, 52);
+  P.GREEN = add(46, 132, 72);
+  P.GREEN2 = add(28, 88, 48);
+  P.YEL = add(214, 196, 72);
+  P.YEL2 = add(168, 150, 40);
+  P.KEG = add(150, 162, 176);
+  P.KEG2 = add(90, 102, 118);
+  P.PURP = add(110, 52, 150);
+  P.TEAL = add(42, 150, 156);
+  P.TEAL2 = add(16, 90, 102);
+  P.KHAKI = add(198, 166, 108);
+  P.KHAKI2 = add(146, 114, 66);
+  P.LENS = add(255, 208, 56);
+  P.WIRE = add(96, 62, 22);
+  P.GRAY = add(70, 70, 82);
+  P.INK = add(16, 12, 20);
+  P.SKIN0 = add(255, 226, 198);
+  P.SKIN3 = add(146, 90, 66);
+  P.MOOSE2 = add(188, 140, 86);
+  P.MOOSE3 = add(90, 54, 28);
+  P.NOSE = add(74, 34, 38);
+  P.PINK2 = add(164, 46, 108);
+  P.BAG = add(176, 138, 82);
+  P.BAG2 = add(108, 76, 40);
+  P.NEON2 = add(196, 48, 128);
+  P.NEON3 = add(102, 16, 64);
+  P.HALO = add(150, 28, 98);
+  P.HALO2 = add(96, 18, 70);
+  P.NEONG2 = add(26, 128, 74);
+  P.NEONG3 = add(10, 58, 36);
+
+  P.WHT = P.WHITE;
+  P.RED = P.DOOR;
+  P.BRN = P.WOOD;
+  P.LGN = P.NEONG;
+  P.LMA = P.NEON;
+  P.LCY = P.BLDG;
+  P.DGR = P.GRAY;
+  P.LGR = P.WALK;
+  P.BLU = P.WALL;
+  P.GRN = P.FLOOR;
+  P.MAG = P.NEON;
+  P.CYN = P.TEAL;
+  P.LRD = P.SKIN;
+  P.LBL = P.BLDG;
+
+  while (rgb.length < 256) rgb.push([0, 0, 0]);
+  RD.RGB = rgb;
+  RD.C = P;
+  RD.W = 320;
+  RD.H = 200;
+  /* Backgrounds stay 320x200. The screen is that picture doubled, so 2x sprites sit at 1:1. */
+  RD.SW = 640;
+  RD.SH = 400;
+  RD.PX = 2;
+  RD.yPri = function (y) {
+    return Math.max(4, Math.min(14, 4 + Math.round((y / RD.H) * 10)));
+  };
+})();
