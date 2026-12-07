@@ -382,9 +382,13 @@
       if (noun === "toilet" && cmd.prep === "in") { useToilet(); return; }
       if (noun === "toilet") { narr(L().lookToilet); return; }
       if (noun === "stall") { narr(L().lookStall); return; }
+      if (noun === "urinal") { narr(L().lookUrinal); return; }
       if (noun === "sink") { narr(L().lookSink); return; }
       if (noun === "mirror") { narr(L().lookMirror); return; }
+      if (noun === "towels") { narr(L().lookTowels); return; }
+      if (noun === "tpaper") { narr(L().lookPaper); return; }
       if (noun === "graffiti") { narr(L().graffiti); RD.award("graffiti", 4); return; }
+      if (noun === "floor") { narr("Green-gray tile with a few honest cracks, a stain that filed early, and crumpled towels that lost the argument with gravity."); return; }
       if (noun === "door") { narr("The door out. A dim hall is on the other side. The bar is past that, still full of reptiles and your attorney."); return; }
     }
     if (room() === "hall") {

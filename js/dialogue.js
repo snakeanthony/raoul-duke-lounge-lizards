@@ -47,7 +47,7 @@
     lookBlocks: "Big windows, close enough to the door to hear the neon buzz, and a smaller one on the upper floor to either side. Dark glass, a wood mullion, a little warm light that does not invite you in. The brick around them is tired in the honest way.",
     lookTrash: "Two metal cans in the alley, dented into a small legal system. One of them has a lid. Neither of them has a future. They smell like the truth, which is to say like beer and a wet cigarette.",
     bar: "Lefty's. The walls are a swimming-pool blue that has seen things. The floor is a grid of sickly green tile. A long bar of dark wood holds the middle of the room like a witness stand. Your attorney is on a stool. A chimpanzee is negotiating with a glass. A jukebox sulks on the left. A moose head on the blue wall is judging the entire docket. A red door waits on the right. An arch on the left is marked HALL, and it smells like carpet that has given up.",
-    bath: "The restroom is green, cracked, and taking it personally. A wooden door, a sink, a toilet, and a wall edited in marker. The light is a guilty fluorescent. It smells like lime, panic, and a janitor who quit on principle.",
+    bath: "The restroom is green, cracked, and taking it personally. Stalls along the far wall, a urinal with opinions, a sink under a dingy mirror, and a wooden door that still leads out. The light is a guilty fluorescent. It smells like lime, panic, and a janitor who quit on principle.",
     back: "Behind the red door the walls are the green of a pool table that lost. The floor is yellow and untrustworthy. Red stairs climb into a private dark. A guard the size of a vending machine sits in the way. A few kegs mind their own business.",
     hall: "A short, mean corridor between the tank and the plumbing. The wallpaper is the color of a bruised peach and it is losing. A red runner goes the length of the floor and has been walked into a confession. A pay phone sulks on the left. A cigarette machine glows like a small bad church. A tacky sunset hangs in a gold frame that is trying too hard. OFFICE is shut. RESTROOM is at the far end, under a ceiling bulb that cannot decide if it is employed.",
     barAgain: [
@@ -109,11 +109,46 @@
     useHallMachine: "You feed the cigarette machine a theory and a dollar's worth of hope. It coughs, thinks, and drops nothing. The window of packs looks back at you like a jury that has seen the holder already in your teeth and finds a second cigarette redundant.",
     useHallOffice: "The office door does not open. The knob turns a polite quarter-inch and then remembers its job. Lefty's books are not a tourist attraction.",
     talkHallPhone: "You talk into the pay phone without lifting it, which is either efficiency or a symptom. Something on the line breathes in a rhythm that is not quite human and not quite busy signal. It says your name wrong, on purpose, and then the line goes back to being a wall.",
-    lookToilet: "A porcelain confessional. The seat is up, or down, or in a jurisdiction of its own. Something about it suggests hidden exhibits.",
-    lookStall: "The stall door hangs like a witness who might still talk. Inside: the toilet, the usual darkness, and the possibility of a clue with a staple.",
-    lookSink: "A sink that has washed the hands of the guilty and the merely festive. The faucet looks ready to plead.",
-    lookMirror: "The mirror shows a man with a visor, a bent cigarette, and the eyes of a documentary nobody consented to. He seems to recognize you, which is the worst possible outcome. Behind him, for a blink, the tiles grow scales.",
-    graffiti: "You read the wall, which has been edited by a dozen unsteady philosophers:\n\nNO APE\nASK ATTORNEY\nREPTILES KNOW\nLEFTY LIES\nWASH UP SAVAGE\nI CAME HUMAN\n\nSomewhere in that mess is a legal strategy. Your attorney knows the reptiles. The wall is not ready to say the sentence for you.",
+    lookToilet: [
+      "A porcelain confessional at human size. Bowl, seat, tank, and a rumor of exhibits under the rim.",
+      "The toilet is ordinary enough to be sinister. Something about the seat suggests a clue with a staple.",
+      "White china, a tired tank, and the posture of a witness who has already talked once."
+    ],
+    lookStall: [
+      "Two closed doors and one ajar. The open stall frames a toilet and a roll of paper that has seen worse nights.",
+      "Partitions the color of old soup. One door hangs open like a witness who might still talk.",
+      "The stalls keep their distance from each other. The middle one forgot how."
+    ],
+    lookUrinal: [
+      "A wall-mounted white trough with a cake nobody should negotiate with. The drain has a personal history.",
+      "Porcelain for standing arguments. It smells like ammonia and a warning you already ignored.",
+      "The urinal keeps its counsel. The cake does not."
+    ],
+    lookSink: [
+      "A small sink under a faucet that arrives reluctant. It has washed guilt and glitter in equal measure.",
+      "Basin, pedestal, and a tap ready to plead. Your hands will leave, but the guilt will keep a deposit.",
+      "A sink at honest height. The porcelain remembers every rinse it did not finish."
+    ],
+    lookMirror: [
+      "The dingy mirror shows a man with a visor and a bent cigarette. A crack cuts his left eye in half, which feels editorial.",
+      "Smudges, a hairline fracture, and your own face filing a complaint. For a blink the tiles behind you grow scales.",
+      "A cheap rectangle of glass that has fogged, cleared, and given up. It still knows you."
+    ],
+    lookTowels: [
+      "Crumpled paper towels on the tile, each one a dropped alibi. None of them will mop anything now.",
+      "White wads on the floor. Someone dried their hands and then abandoned the evidence.",
+      "A few spent towels, flattened into the cracks. The floor is collecting affidavits."
+    ],
+    lookPaper: [
+      "A roll on a metal arm inside the open stall. Half gone, still willing, slightly judgmental.",
+      "Toilet paper on a holder that has not been replaced since the Carter administration of bad ideas.",
+      "The roll turns with a squeak. It has heard every stall confession in the county."
+    ],
+    graffiti: [
+      "You read the small notes, scratched and marked low on the plaster:\n\nFOR A GOOD TIME CALL 555-LIZD\nDONT EAT THE URINAL CAKES\nASK LAWYER\nREPTILES\n\nSomewhere in that mess is a legal strategy. The wall is not ready to say the stairs sentence for you.",
+      "Marker philosophy at eye level for a shorter crime:\n\nFOR A GOOD TIME CALL 555-LIZD\nDONT EAT THE URINAL CAKES\nASK LAWYER\nREPTILES\n\nYour attorney would bill you for reading it aloud.",
+      "The notes are smaller than the old manifesto, and somehow meaner:\n\nFOR A GOOD TIME CALL 555-LIZD\nDONT EAT THE URINAL CAKES\n\nPlus a lawyer and some reptiles. The usual docket."
+    ],
     lookStairs: "Stairs. They go up into a dark that charges a cover. A large man is the cover.",
     lookStairsOpen: "The stairs are clear. They smell like cologne, ozone, and the end of a demo.",
     lookChair: "A chair built for a man who sits the way other men build walls. It is occupied, or it was, and it remembers the weight.",
